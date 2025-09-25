@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "458985339742",
+    "project_id": "fcmapp-1f83d",
+    "storage_bucket": "fcmapp-1f83d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458985339742:android:a01a55f3aec2af392aadcf",
+        "android_client_info": {
+          "package_name": "com.haiderr_6227.fcmapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC69M46bDvr-6Kbqy2qziDzzc5I1h2ZI7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
